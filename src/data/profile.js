@@ -76,9 +76,9 @@ export const profile = {
   videos: {
     // Vídeo principal: se abre con el botón play de la portada y aparece grande en "Highlights".
     main: {
-      url: 'https://www.youtube.com/watch?v=EDITAR',
-      title: { es: 'EDITAR: Highlights temporada 2025-26', en: 'EDIT: 2025-26 season highlights' },
-      duration: 'EDITAR: m:ss',
+      url: 'https://youtu.be/TypNw7huaA8',
+      title: 'Highlights',
+      duration: '5:06',
     },
 
     // Vídeos secundarios por categoría. Son opcionales:
